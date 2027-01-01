@@ -26,6 +26,7 @@
 *   [Orqa FPV.SkyDive](https://link.zhihu.com/?target=https%3A//skydive.orqafpv.com/) - Orqa FPV（第一人称视角）的赛车和自由泳模拟器。
 *   [RotorRush](https://link.zhihu.com/?target=http%3A//rotorrush.com/) -前身为FPV（第一人称视角）活动。基于订阅的模拟器。
 *   [VelociDrone](https://link.zhihu.com/?target=https%3A//www.velocidrone.com/) - 多人FPV（第一人称视角）赛车模拟器。
+* [BotsTest AI Lab](https://ai.botstest.com/) - 免费免安装浏览器端 3D 机器人仿真实验室，内置 74 款官方 MuJoCo Menagerie 机器人模型、35 个 3D 场景、41 项三级任务与 PID/LQR/MPC/ADRC 闭环控制器。
 
 ### 发射器的固件
 
