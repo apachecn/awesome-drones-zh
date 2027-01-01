@@ -13,6 +13,7 @@
 *   [ArduPilot Mission Planner](https://link.zhihu.com/?target=https%3A//github.com/ArduPilot/MissionPlanner) - 开源的无人机任务计划软件。
 *   [Paparazzi](https://link.zhihu.com/?target=http%3A//wiki.paparazziuav.org/wiki/Main_Page) - 用于无人机的软件套件，包括地面控制和自动驾驶。
 *   [QGroundControl](https://link.zhihu.com/?target=http%3A//qgroundcontrol.com/) - 用于基于PX4和ArduPilot的无人机的地面控制站。
+*   [FlyTool](https://impatrick.blog/FlyTool/) - 香港专用的UAV Forecast替代品。
 
 ### 模拟器
 
